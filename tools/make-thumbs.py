@@ -42,6 +42,8 @@ CROPS = [
     ("factory-direct.png", (0, 170, 730, 552), "factory-direct.jpg"),
     # The mother's question and the expectant faces — no banknote loafers in frame.
     ("the-benjamins.png", (60, 190, 680, 516), "the-benjamins.jpg"),
+    # The garage sign and the girls at work on the cars — the full slogan stays out of frame.
+    ("free-bullet-proofing.png", (350, 300, 1750, 1035), "free-bullet-proofing.jpg"),
 ]
 
 

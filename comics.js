@@ -136,5 +136,17 @@ window.COMICS = [
     alt: "In a wood-paneled shoe store, a smiling saleswoman holds up a pair of loafers made from hundred-dollar bills with Benjamin Franklin portraits while a mother and her teenage daughter look on hopefully.",
     lead: "A mother and daughter are shopping for shoes, and the daughter has very firm ideas about what everyone is wearing. The answer may cost more than they thought.",
     thumb: "comics/thumbs/the-benjamins.jpg"
+  },
+  {
+    number: 11,
+    slug: "free-bullet-proofing",
+    title: "Free Bullet Proofing",
+    date: "2026-11-23",
+    image: "comics/free-bullet-proofing.png",
+    width: 2172,
+    height: 1064,
+    alt: "A wide illustration of a garage with a sign reading \"FREE BULLET PROOFING, COURTESY OF BNOS YISROEL OF BALTIMORE\". Girls in modest school uniforms apply \"INVISIBLE CLASSROOMS\" stickers to cars arriving and leaving, while a purple banner below reads \"INVISIBLE CLASSROOMS — Teachable moments beyond the classroom walls\". A white masthead above carries the Yapchik Juice wordmark and the title \"Nov 23-24\".",
+    lead: "A Baltimore school's latest community initiative has drivers lining up for a protection no ordinary body shop can offer. The sticker is the easy part.",
+    thumb: "comics/thumbs/free-bullet-proofing.jpg"
   }
 ];
