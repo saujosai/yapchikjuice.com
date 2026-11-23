@@ -202,6 +202,25 @@ a { color: inherit; }
   border-radius: 6px 4px 7px 3px / 4px 7px 4px 6px;
 }
 
+.strip__link {
+  display: block;
+  cursor: pointer;
+}
+
+.strip__link:focus-visible {
+  outline: 3px solid var(--terracotta);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+.strip__caption {
+  text-align: center;
+  margin: var(--s2) 0 0;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
 /* ---------- XKCD-style nav ---------- */
 
 .strip-nav {

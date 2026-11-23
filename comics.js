@@ -147,6 +147,8 @@ window.COMICS = [
     height: 1064,
     alt: "A wide illustration of a garage with a sign reading \"FREE BULLET PROOFING, COURTESY OF BNOS YISROEL OF BALTIMORE\". Girls in modest school uniforms apply \"INVISIBLE CLASSROOMS\" stickers to cars arriving and leaving, while a purple banner below reads \"INVISIBLE CLASSROOMS — Teachable moments beyond the classroom walls\". A white masthead above carries the Yapchik Juice wordmark and the title \"Nov 23-24\".",
     lead: "A Baltimore school's latest community initiative has drivers lining up for a protection no ordinary body shop can offer. The sticker is the easy part.",
-    thumb: "comics/thumbs/free-bullet-proofing.jpg"
+    thumb: "comics/thumbs/free-bullet-proofing.jpg",
+    link: "https://thechesedfund.com/bnosyisroel/invisibleclassrooms/teams/saitowitzfamily",
+    caption: "Please click on the comic to donate!"
   }
 ];

@@ -199,6 +199,13 @@ function renderStrip(comic, index, stripOnly = false) {
     STRIP_NUMBER: esc(`Strip ${number} of ${comics.length} · ${formatDate(comic.date)} · ${formatHebrewDate(comic.date)}`),
     STRIP_IMAGE_SRC: esc("/" + comic.image),
     STRIP_IMAGE_ALT: esc(comic.alt),
+    STRIP_LINK_OPEN: comic.link
+      ? `<a class="strip__link" href="${esc(comic.link)}" target="_blank" rel="noopener noreferrer">`
+      : "",
+    STRIP_LINK_CLOSE: comic.link ? "</a>" : "",
+    STRIP_CAPTION: comic.caption
+      ? `\n        <figcaption class="strip__caption">${esc(comic.caption)}</figcaption>`
+      : "",
     IMAGE_WIDTH: comic.width,
     IMAGE_HEIGHT: comic.height,
     NAV_FIRST_HREF: "/c/1/",
