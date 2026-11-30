@@ -44,6 +44,8 @@ CROPS = [
     ("the-benjamins.png", (60, 190, 680, 516), "the-benjamins.jpg"),
     # The garage sign and the girls at work on the cars — the full slogan stays out of frame.
     ("free-bullet-proofing.png", (350, 300, 1750, 1035), "free-bullet-proofing.jpg"),
+    # The masthead, ribbon and first three unlabeled donuts — the flavor list stays out of frame.
+    ("chanukah-flavor-innovations.png", (0, 15, 1000, 540), "chanukah-flavor-innovations.jpg"),
 ]
 
 

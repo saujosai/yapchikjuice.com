@@ -150,5 +150,17 @@ window.COMICS = [
     thumb: "comics/thumbs/free-bullet-proofing.jpg",
     link: "https://thechesedfund.com/bnosyisroel/invisibleclassrooms/teams/saitowitzfamily",
     caption: "Please click on the comic to donate!"
+  },
+  {
+    number: 12,
+    slug: "chanukah-flavor-innovations",
+    title: "Chanukah Flavor Innovations",
+    date: "2026-11-30",
+    image: "comics/chanukah-flavor-innovations.png",
+    width: 1584,
+    height: 726,
+    alt: "Five Chanukah donuts in a row, each with a hand-lettered label: TUNA CARAMEL, HORSERADISH, TZIMMES, CHOLENT, and PTCHA. The cholent donut is covered in dark brown bean, barley, and meat stew with steam rising, and the plain glazed PTCHA donut has a small JIGGLY tag. A ribbon overhead reads CHANUKAH FLAVOR INNOVATIONS, with the Yapchik Juice masthead above and a full-width sponsor band below reading A project of ParnasaMatch.com | Free Insider Job Referrals.",
+    lead: "The donut shop has rolled out its Chanukah lineup, and the new flavors take inspiration from some unexpected corners of the family table.",
+    thumb: "comics/thumbs/chanukah-flavor-innovations.jpg"
   }
 ];
